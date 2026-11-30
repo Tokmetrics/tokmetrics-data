@@ -1,0 +1,267 @@
+{
+  "updated": "2026-11-30T10:17:00Z",
+  "rankedBy": "GMV, last 28 days (FastMoss)",
+  "show": 10,
+  "shops": [
+    {
+      "name": "P.Louise",
+      "category": "Beauty & Personal Care",
+      "logo": "https://s.500fd.com/tt_shop/cf06d0074d6f47949cfccae94af63b81~tplv-tulkllf4y5-resize-webp:300:300.webp",
+      "rating": 4.5,
+      "productsOn": "789",
+      "ukRank": 1,
+      "last28": {
+        "gmv": "£12.1m",
+        "gmvValue": 12100000,
+        "units": "541.7k",
+        "unitsValue": 541700,
+        "affiliates": "4.7k",
+        "videos": "36.9k",
+        "lives": "6.5k"
+      },
+      "allTime": {
+        "gmv": "£202.4m",
+        "units": "10.6m",
+        "affiliates": "32.9k",
+        "videos": "414.8k",
+        "lives": "67.8k"
+      },
+      "rank": 1,
+      "tiktokUrl": "https://shop.tiktok.com/gb/store/plmakeupacademy/7494608413204122336"
+    },
+    {
+      "name": "medicube UK",
+      "category": "Beauty & Personal Care",
+      "logo": "https://s.500fd.com/tt_shop/26ecba0b60364ec2a9cfc0eefe829db5~tplv-t5fjg24jzw-resize-png:300:300.png",
+      "rating": 4.9,
+      "productsOn": "170",
+      "ukRank": 2,
+      "last28": {
+        "gmv": "£12.1m",
+        "gmvValue": 12100000,
+        "units": "515.7k",
+        "unitsValue": 515700.00000000006,
+        "affiliates": "6.6k",
+        "videos": "43.9k",
+        "lives": "7.6k"
+      },
+      "allTime": {
+        "gmv": "£69.4m",
+        "units": "3.5m",
+        "affiliates": "24.7k",
+        "videos": "379.5k",
+        "lives": "47.8k"
+      },
+      "rank": 2,
+      "tiktokUrl": "https://shop.tiktok.com/gb/store/medicube-uk/7496304415144774132"
+    },
+    {
+      "name": "BellaVita UK",
+      "category": "Beauty & Personal Care",
+      "logo": "https://s.500fd.com/tt_shop/98ee5b842b534d9cbb5b01778eee6c51~tplv-t5fjg24jzw-resize-png:300:300.png",
+      "rating": 4.8,
+      "productsOn": "174",
+      "ukRank": 10,
+      "last28": {
+        "gmv": "£3.4m",
+        "gmvValue": 3400000,
+        "units": "171.5k",
+        "unitsValue": 171500,
+        "affiliates": "7.2k",
+        "videos": "32.1k",
+        "lives": "6.4k"
+      },
+      "allTime": {
+        "gmv": "£19.5m",
+        "units": "832.7k",
+        "affiliates": "23.3k",
+        "videos": "204.3k",
+        "lives": "35.1k"
+      },
+      "rank": 3,
+      "tiktokUrl": "https://shop.tiktok.com/gb/store/bellavita-uk/7495800853072349547"
+    },
+    {
+      "name": "LOOKFANTASTIC",
+      "category": "Beauty & Personal Care",
+      "logo": "https://s.500fd.com/tt_shop/813e1606cff740e9932168cfe95e5c4f~tplv-tulkllf4y5-resize-webp:300:300.webp",
+      "rating": 4.7,
+      "productsOn": "4.7k",
+      "ukRank": 37,
+      "last28": {
+        "gmv": "£2.0m",
+        "gmvValue": 2000000,
+        "units": "72.1k",
+        "unitsValue": 72100,
+        "affiliates": "3.0k",
+        "videos": "10.6k",
+        "lives": "2.9k"
+      },
+      "allTime": {
+        "gmv": "£27.8m",
+        "units": "1.4m",
+        "affiliates": "36.7k",
+        "videos": "133.0k",
+        "lives": "27.6k"
+      },
+      "rank": 4,
+      "tiktokUrl": "https://shop.tiktok.com/gb/store/lookfantastic/7494006325298104216"
+    },
+    {
+      "name": "Ulike UK",
+      "category": "Beauty & Personal Care",
+      "logo": "https://s.500fd.com/tt_shop/da7c3529dd6c456c8145898a4e321874~tplv-t5fjg24jzw-resize-png:300:300.png",
+      "rating": 4.6,
+      "productsOn": "14",
+      "ukRank": 75,
+      "last28": {
+        "gmv": "£1.9m",
+        "gmvValue": 1900000,
+        "units": "6.6k",
+        "unitsValue": 6600,
+        "affiliates": "1.0k",
+        "videos": "4.6k",
+        "lives": "1.6k"
+      },
+      "allTime": {
+        "gmv": "£5.5m",
+        "units": "22.1k",
+        "affiliates": "2.9k",
+        "videos": "18.3k",
+        "lives": "6.8k"
+      },
+      "rank": 5,
+      "tiktokUrl": "https://shop.tiktok.com/gb/store/ulike-uk/7494210729619326665"
+    },
+    {
+      "name": "MADEBYMITCHELL",
+      "category": "Beauty & Personal Care",
+      "logo": "https://s.500fd.com/tt_shop/e5f67326c78e4f2dab970e2d0ad1f014~tplv-tulkllf4y5-resize-webp:300:300.webp",
+      "rating": 4.4,
+      "productsOn": "284",
+      "ukRank": 9,
+      "last28": {
+        "gmv": "£1.6m",
+        "gmvValue": 1600000,
+        "units": "85.6k",
+        "unitsValue": 85600,
+        "affiliates": "1.3k",
+        "videos": "3.4k",
+        "lives": "1.6k"
+      },
+      "allTime": {
+        "gmv": "£81.3m",
+        "units": "6.0m",
+        "affiliates": "21.7k",
+        "videos": "144.0k",
+        "lives": "28.2k"
+      },
+      "rank": 6,
+      "tiktokUrl": "https://shop.tiktok.com/gb/store/madebymitchell/7494548121986763046"
+    },
+    {
+      "name": "L'Oréal Paris UK",
+      "category": "Beauty & Personal Care",
+      "logo": "https://s.500fd.com/tt_shop/58ad08c16ca14c25938ecc5253c3c53f~tplv-o3syd03w52-resize-png:300:300.png",
+      "rating": 4.5,
+      "productsOn": "153",
+      "ukRank": 18,
+      "last28": {
+        "gmv": "£1.6m",
+        "gmvValue": 1600000,
+        "units": "45.1k",
+        "unitsValue": 45100,
+        "affiliates": "4.2k",
+        "videos": "14.1k",
+        "lives": "4.4k"
+      },
+      "allTime": {
+        "gmv": "£25.0m",
+        "units": "1.2m",
+        "affiliates": "21.6k",
+        "videos": "138.9k",
+        "lives": "36.8k"
+      },
+      "rank": 7,
+      "tiktokUrl": "https://shop.tiktok.com/gb/store/lorealparisuk/7494904982484388424"
+    },
+    {
+      "name": "PRITOM World",
+      "category": "Phones & Electronics",
+      "logo": "https://s.500fd.com/tt_shop/13fedf63acf84a36bdb88619e6d521c5~tplv-tulkllf4y5-resize-webp:300:300.webp",
+      "rating": 3.9,
+      "productsOn": "26",
+      "ukRank": 60,
+      "last28": {
+        "gmv": "£1.2m",
+        "gmvValue": 1200000,
+        "units": "14.3k",
+        "unitsValue": 14300,
+        "affiliates": "392",
+        "videos": "951",
+        "lives": "1.1k"
+      },
+      "allTime": {
+        "gmv": "£5.2m",
+        "units": "81.8k",
+        "affiliates": "2.8k",
+        "videos": "10.7k",
+        "lives": "9.8k"
+      },
+      "rank": 8,
+      "tiktokUrl": "https://shop.tiktok.com/gb/store/pritom-world/7496101341491333987"
+    },
+    {
+      "name": "Makeup Revolution",
+      "category": "Beauty & Personal Care",
+      "logo": "https://s.500fd.com/tt_shop/8b39c54404aa46728a822444540cc22c~tplv-tulkllf4y5-resize-webp:300:300.webp",
+      "rating": 4.1,
+      "productsOn": "446",
+      "ukRank": 120,
+      "last28": {
+        "gmv": "£1.1m",
+        "gmvValue": 1100000,
+        "units": "53.8k",
+        "unitsValue": 53800,
+        "affiliates": "1.9k",
+        "videos": "5.0k",
+        "lives": "1.7k"
+      },
+      "allTime": {
+        "gmv": "£5.2m",
+        "units": "303.9k",
+        "affiliates": "8.8k",
+        "videos": "42.4k",
+        "lives": "11.0k"
+      },
+      "rank": 9,
+      "tiktokUrl": "https://shop.tiktok.com/gb/store/makeup-revolution/7494006921860253594"
+    },
+    {
+      "name": "Give Me Cosmetics",
+      "category": "Beauty & Personal Care",
+      "logo": "https://s.500fd.com/tt_shop/d22b4399241d44d4900bb7df4bc812ff~tplv-o3syd03w52-resize-png:300:300.png",
+      "rating": 3.4,
+      "productsOn": "187",
+      "ukRank": 197,
+      "last28": {
+        "gmv": "£1.0m",
+        "gmvValue": 1000000,
+        "units": "47.9k",
+        "unitsValue": 47900,
+        "affiliates": "737",
+        "videos": "1.9k",
+        "lives": "1.0k"
+      },
+      "allTime": {
+        "gmv": "£22.4m",
+        "units": "1.2m",
+        "affiliates": "12.1k",
+        "videos": "50.7k",
+        "lives": "12.9k"
+      },
+      "rank": 10,
+      "tiktokUrl": "https://shop.tiktok.com/gb/store/give-me-cosmetics/7494521962761848990"
+    }
+  ]
+}
