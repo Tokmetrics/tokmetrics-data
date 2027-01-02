@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T02:31:08.607Z",
+  "updated": "2027-01-02T08:28:35.799Z",
   "source": "Kalodata UK Product, saved filter 'Predictive Insights' (scored, best 6 not saturated); shop and image from Kalodata (TikTok Shop listings were behind a verification check today)",
   "count": 6,
   "products": [
@@ -74,6 +74,29 @@
     },
     {
       "position": 4,
+      "productId": "1729579830018607398",
+      "product": "Lip Kits (Includes 3 Items) - Made by Mitchell Makeup",
+      "productUrl": "https://www.tiktok.com/shop/gb/pdp/1729579830018607398",
+      "score": 8.4,
+      "timing": "2-3 days",
+      "momentum": "Early",
+      "growth": ">999.9%",
+      "creators": 218,
+      "commission": "10%",
+      "trend": [
+        50,
+        40,
+        70,
+        40,
+        190,
+        1181,
+        1377
+      ],
+      "shop": "Made by Mitchell",
+      "image": "https://img.kalocdn.com/tiktok.product/1729579830018607398/cover.png"
+    },
+    {
+      "position": 5,
       "productId": "1729403089637575950",
       "product": "Liquid B12 Complex (2 Month Supply)",
       "productUrl": "https://www.tiktok.com/shop/gb/pdp/1729403089637575950",
@@ -96,7 +119,7 @@
       "image": "https://img.kalocdn.com/tiktok.product/1729403089637575950/cover.png"
     },
     {
-      "position": 5,
+      "position": 6,
       "productId": "1729457777023225595",
       "product": "Ninja Kitchen Professional Stackable Food Chopper | 200W | Pulse Technology | Chop, Mince & Purée | 2 Stackable Bowls with Storage Lids | Dishwasher-Safe Parts | NJ1002UKBK",
       "productUrl": "https://www.tiktok.com/shop/gb/pdp/1729457777023225595",
@@ -117,29 +140,6 @@
       ],
       "shop": "Ninja UK",
       "image": "https://img.kalocdn.com/tiktok.product/1729457777023225595/cover.png"
-    },
-    {
-      "position": 6,
-      "productId": "1729650765365222139",
-      "product": "Ninja Sip Perfect Hot Drinks Travel Flask | Made BPA-Free & Dishwasher Safe | Perfect stocking stuffer | DW1203EUUK",
-      "productUrl": "https://www.tiktok.com/shop/gb/pdp/1729650765365222139",
-      "score": 7.9,
-      "timing": "3-5 days",
-      "momentum": "Early",
-      "growth": "127.2%",
-      "creators": 204,
-      "commission": "6%",
-      "trend": [
-        326,
-        502,
-        502,
-        628,
-        578,
-        1731,
-        1575
-      ],
-      "shop": "Ninja UK",
-      "image": "https://img.kalocdn.com/tiktok.product/1729650765365222139/cover.png"
     }
   ]
 }
